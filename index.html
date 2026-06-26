@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Akton Injection | Foundation Repair Montreal</title>
+    <meta
+      name="description"
+      content="Modern bilingual demo site for Akton Injection, foundation repair and waterproofing specialists serving Montreal, Laval, South Shore and West Island."
+    >
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="topline">
+        <a href="tel:15146946622" data-i18n="toplineMontreal">Montreal 514-694-6622</a>
+        <a href="tel:14502311836">Laval 450-231-1836</a>
+        <a href="tel:14505000743" data-i18n="toplineSouth">South Shore 450-500-0743</a>
+      </div>
+
+      <nav class="nav-shell" aria-label="Primary">
+        <a class="brand" href="#home" aria-label="Akton Injection">
+          <span class="brand-mark">
+            <img src="assets/logo-white.png" alt="">
+          </span>
+          <span>
+            <strong>Akton Injection</strong>
+            <small data-i18n="brandSub">Foundation specialists</small>
+          </span>
+        </a>
+
+        <div class="nav-links">
+          <a href="#services" data-i18n="navServices">Services</a>
+          <a href="#projects" data-i18n="navProjects">Projects</a>
+          <a href="#process" data-i18n="navProcess">Process</a>
+          <a href="#contact" data-i18n="navContact">Contact</a>
+        </div>
+
+        <div class="nav-actions">
+          <div class="language-toggle" aria-label="Language">
+            <button class="lang-btn is-active" type="button" data-lang="en" aria-pressed="true">EN</button>
+            <button class="lang-btn" type="button" data-lang="fr" aria-pressed="false">FR</button>
+          </div>
+          <a class="btn btn-primary nav-cta" href="#contact" data-i18n="navEstimate">Free estimate</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="home">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="eyebrow" data-i18n="heroEyebrow">RBQ# 8350-4001-10 | Since 1976</p>
+          <h1 id="hero-title">Akton Injection</h1>
+          <p class="hero-lead" data-i18n="heroLead">
+            Certified foundation repair, waterproofing, crack injection and concrete lifting specialists across Montreal, Laval, the South Shore and West Island.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contact" data-i18n="heroPrimary">Request a free estimate</a>
+            <a class="btn btn-secondary" href="tel:15146946622" data-i18n="heroSecondary">Call 514-694-6622</a>
+          </div>
+          <dl class="hero-proof" aria-label="Company highlights">
+            <div>
+              <dt>4.9</dt>
+              <dd data-i18n="proofRating">Google rating</dd>
+            </div>
+            <div>
+              <dt>410+</dt>
+              <dd data-i18n="proofReviews">customer reviews</dd>
+            </div>
+            <div>
+              <dt>40k</dt>
+              <dd data-i18n="proofClients">satisfied clients</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="trust-band" aria-label="Certifications">
+        <div class="trust-copy">
+          <strong data-i18n="trustTitle">Bonded, insured and certified</strong>
+          <span data-i18n="trustText">CAA approved, Delta-MS installer, APCHQ member and RBQ certified.</span>
+        </div>
+        <div class="trust-logos">
+          <img src="assets/caa-approved.png" alt="CAA approved">
+          <img src="assets/delta-certified.png" alt="Delta certified installer">
+          <img src="assets/apchq.png" alt="APCHQ">
+        </div>
+      </section>
+
+      <section class="section intro-section">
+        <div class="section-grid">
+          <div>
+            <p class="section-kicker" data-i18n="introKicker">Foundation contractor</p>
+            <h2 data-i18n="introTitle">A dry, stable home starts below grade.</h2>
+          </div>
+          <div class="intro-copy">
+            <p data-i18n="introText">
+              Akton Injection handles foundation repairs and waterproofing with proven products selected for Montreal's climate, from liquid membranes and drainage boards to polyurethane and epoxy injection systems.
+            </p>
+            <p data-i18n="introText2">
+              The refreshed experience puts the urgent homeowner questions first: what is wrong, how it will be fixed, and who to call now.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-muted" id="services">
+        <div class="section-heading">
+          <p class="section-kicker" data-i18n="servicesKicker">Services</p>
+          <h2 data-i18n="servicesTitle">Specialized repair paths for foundations, water and concrete.</h2>
+        </div>
+
+        <div class="service-grid">
+          <article class="service-card">
+            <span class="service-number">01</span>
+            <h3 data-i18n="serviceFoundationTitle">Foundation repairs</h3>
+            <p data-i18n="serviceFoundationText">Stabilization, membranes, waterproofing and structural repairs for cracked or weakened foundations.</p>
+          </article>
+          <article class="service-card">
+            <span class="service-number">02</span>
+            <h3 data-i18n="serviceCracksTitle">Crack injections</h3>
+            <p data-i18n="serviceCracksText">Interior and exterior epoxy or polyurethane injections using high-pressure systems for durable sealing.</p>
+          </article>
+          <article class="service-card">
+            <span class="service-number">03</span>
+            <h3 data-i18n="serviceDrainTitle">French drains</h3>
+            <p data-i18n="serviceDrainText">Interior and exterior drainage, sump pumps, window wells and foundation membranes to move water away.</p>
+          </article>
+          <article class="service-card">
+            <span class="service-number">04</span>
+            <h3 data-i18n="serviceConcreteTitle">Concrete lifting</h3>
+            <p data-i18n="serviceConcreteText">Lift and restore driveways, patios, pool decks and slabs without full replacement when possible.</p>
+          </article>
+          <article class="service-card">
+            <span class="service-number">05</span>
+            <h3 data-i18n="serviceFloorsTitle">Garage and basement floors</h3>
+            <p data-i18n="serviceFloorsText">Slab replacement, pyrite removal, driveway drains and basement floor lowering for long-term performance.</p>
+          </article>
+          <article class="service-card">
+            <span class="service-number">06</span>
+            <h3 data-i18n="serviceRadonTitle">Radon and protection</h3>
+            <p data-i18n="serviceRadonText">Radon mitigation, encapsulation, dehumidification and pump systems for healthier lower levels.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section issue-section">
+        <div class="issue-visual">
+          <img src="assets/family-home.jpg" alt="Family at home">
+        </div>
+        <div class="issue-content">
+          <p class="section-kicker" data-i18n="issueKicker">Start with the symptom</p>
+          <h2 data-i18n="issueTitle">Not sure which repair you need?</h2>
+          <div class="issue-list">
+            <article>
+              <h3 data-i18n="issueLeakTitle">Water is entering the basement</h3>
+              <p data-i18n="issueLeakText">Book an inspection for drainage, membranes, sump pumps and crack sealing.</p>
+            </article>
+            <article>
+              <h3 data-i18n="issueCrackTitle">A wall or floor crack is growing</h3>
+              <p data-i18n="issueCrackText">Identify whether injection, stabilization or exterior protection is the right route.</p>
+            </article>
+            <article>
+              <h3 data-i18n="issueConcreteTitle">Concrete has sunk or shifted</h3>
+              <p data-i18n="issueConcreteText">Assess lifting, replacement or drainage improvements before the damage spreads.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-muted" id="projects">
+        <div class="section-heading">
+          <p class="section-kicker" data-i18n="projectsKicker">Project proof</p>
+          <h2 data-i18n="projectsTitle">Existing Akton project media, reframed for scanning.</h2>
+        </div>
+        <div class="project-grid">
+          <article class="project-card project-card-large">
+            <img src="assets/project-waterproofing.jpg" alt="Exterior waterproofing membrane and drain installation">
+            <div>
+              <span data-i18n="projectWaterproofingTag">Foundation waterproofing</span>
+              <h3 data-i18n="projectWaterproofingTitle">Exterior drainage and membrane protection</h3>
+            </div>
+          </article>
+          <article class="project-card">
+            <img src="assets/project-concrete-lift.jpg" alt="Concrete lifting work on a sidewalk">
+            <div>
+              <span data-i18n="projectLiftTag">Concrete lifting</span>
+              <h3 data-i18n="projectLiftTitle">Slab leveling for walkways and patios</h3>
+            </div>
+          </article>
+          <article class="project-card">
+            <img src="assets/project-crack-repair.jpg" alt="Interior crack repair with stabilization plate">
+            <div>
+              <span data-i18n="projectCrackTag">Crack injection</span>
+              <h3 data-i18n="projectCrackTitle">Interior wall repair and stabilization</h3>
+            </div>
+          </article>
+          <article class="project-card">
+            <img src="assets/project-garage-floor.jpg" alt="Finished garage floor">
+            <div>
+              <span data-i18n="projectGarageTag">Garage floors</span>
+              <h3 data-i18n="projectGarageTitle">Clean slab replacement and finishing</h3>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section process-section" id="process">
+        <div class="section-heading">
+          <p class="section-kicker" data-i18n="processKicker">How work starts</p>
+          <h2 data-i18n="processTitle">Clear steps before any repair begins.</h2>
+        </div>
+        <div class="process-grid">
+          <article>
+            <span>1</span>
+            <h3 data-i18n="processInspectTitle">Inspect</h3>
+            <p data-i18n="processInspectText">Review water entry, cracks, soil conditions and access around the affected area.</p>
+          </article>
+          <article>
+            <span>2</span>
+            <h3 data-i18n="processDiagnoseTitle">Diagnose</h3>
+            <p data-i18n="processDiagnoseText">Explain whether the issue calls for injection, drainage, lifting, replacement or stabilization.</p>
+          </article>
+          <article>
+            <span>3</span>
+            <h3 data-i18n="processRepairTitle">Repair</h3>
+            <p data-i18n="processRepairText">Use certified crews and products selected for Quebec freeze-thaw conditions.</p>
+          </article>
+          <article>
+            <span>4</span>
+            <h3 data-i18n="processProtectTitle">Protect</h3>
+            <p data-i18n="processProtectText">Leave homeowners with the next maintenance steps and direct contact for support.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section legacy-section">
+        <div>
+          <p class="section-kicker" data-i18n="legacyKicker">Built on trust</p>
+          <h2 data-i18n="legacyTitle">Local foundation work with long memory.</h2>
+          <p data-i18n="legacyText">
+            The current site emphasizes Akton's certified team, advanced materials and thousands of satisfied customers. This demo keeps those signals visible, but gives them calmer hierarchy and clearer calls to action.
+          </p>
+        </div>
+        <img src="assets/akton-since-1976.png" alt="Akton since 1976, 40,000 satisfied customers">
+      </section>
+
+      <section class="contact-section" id="contact">
+        <div class="contact-panel">
+          <div>
+            <p class="section-kicker" data-i18n="contactKicker">Contact</p>
+            <h2 data-i18n="contactTitle">Get a foundation specialist on the file.</h2>
+            <p data-i18n="contactText">Share the symptom, location and a few details. Akton can route the request to the right service area.</p>
+            <div class="contact-lines">
+              <a href="tel:15146946622" data-i18n="contactMontrealPhone">Montreal / West Island: 514-694-6622</a>
+              <a href="tel:14502311836" data-i18n="contactLavalPhone">Laval: 450-231-1836</a>
+              <a href="tel:14505000743" data-i18n="contactSouthPhone">South Shore: 450-500-0743</a>
+              <a href="mailto:info@akton.ca">info@akton.ca</a>
+            </div>
+          </div>
+
+          <form class="quote-form" id="quote-form">
+            <label>
+              <span data-i18n="formName">Name</span>
+              <input name="name" type="text" autocomplete="name" data-i18n-placeholder="formNamePlaceholder" placeholder="Your name">
+            </label>
+            <label>
+              <span data-i18n="formPhone">Phone</span>
+              <input name="phone" type="tel" autocomplete="tel" data-i18n-placeholder="formPhonePlaceholder" placeholder="Best callback number">
+            </label>
+            <label>
+              <span data-i18n="formService">What do you need?</span>
+              <select name="service">
+                <option data-i18n="formServiceOption1">Foundation repair</option>
+                <option data-i18n="formServiceOption2">Crack injection</option>
+                <option data-i18n="formServiceOption3">French drain</option>
+                <option data-i18n="formServiceOption4">Concrete lifting</option>
+                <option data-i18n="formServiceOption5">Garage or basement floor</option>
+              </select>
+            </label>
+            <label>
+              <span data-i18n="formMessage">Project notes</span>
+              <textarea name="message" rows="4" data-i18n-placeholder="formMessagePlaceholder" placeholder="Tell us what you are seeing"></textarea>
+            </label>
+            <button class="btn btn-primary" type="submit" data-i18n="formSubmit">Send request</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div>
+        <strong>Akton Injection</strong>
+        <p>RBQ# 8350-4001-10</p>
+      </div>
+      <address>
+        <span>19420 B Ave Clark-Graham, Baie-D'Urfé, QC H9X 3R8</span>
+        <span>650 Rue Étienne-Lavoie, Laval, QC H7X 0A9</span>
+        <span>5320 Rue Orchard, Saint-Hubert, QC J3Y 2G9</span>
+      </address>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
